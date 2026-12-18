@@ -52,12 +52,15 @@ This project is strictly for **educational, academic, and research purposes**. I
 
 ```text
 dental-tooth-segmentation-unet/
-├── tooth_segmentation_unet_training.ipynb   # Full Kaggle training, evaluation & export notebook
+├── notebooks/
+│   └── tooth_segmentation_unet_training.ipynb  # Full Kaggle training, evaluation & export notebook
 ├── config.py                  # Paths, IMAGE_SIZE=256, and CUDA/CPU device config
 ├── model.py                   # U-Net (ResNet-34) model loader
 ├── utils.py                   # Preprocessing, mask postprocessing & overlay helpers
 ├── predict.py                 # End-to-end inference pipeline
 ├── app.py                     # Bilingual (EN/AR) Flask web application
+├── requirements.txt    # Python dependencies
+├── LICENSE             # Project license
 ├── templates/
 │   └── index.html             # Responsive medical-themed drag-and-drop UI
 └── models/
@@ -71,7 +74,7 @@ dental-tooth-segmentation-unet/
 
 1. Install dependencies:
    ```bash
-   pip install flask torch segmentation-models-pytorch albumentations opencv-python-headless numpy
+   pip install -r requirements.txt
    ```
 2. Set a strong secret key via environment variable (never hardcode secrets):
    ```bash
