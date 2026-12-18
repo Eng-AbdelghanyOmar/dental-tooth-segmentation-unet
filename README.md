@@ -52,7 +52,7 @@ This project is strictly for **educational, academic, and research purposes**. I
 
 ```text
 dental-tooth-segmentation-unet/
-├── notebookf65e3cf0ae.ipynb   # Full Kaggle training, evaluation & export notebook
+├── tooth_segmentation_unet_training.ipynb   # Full Kaggle training, evaluation & export notebook
 ├── config.py                  # Paths, IMAGE_SIZE=256, and CUDA/CPU device config
 ├── model.py                   # U-Net (ResNet-34) model loader
 ├── utils.py                   # Preprocessing, mask postprocessing & overlay helpers
