@@ -62,6 +62,7 @@ dental-tooth-segmentation-unet/
 │   └── index.html             # Responsive medical-themed drag-and-drop UI
 └── models/
     └── best_model.pth         # Trained weights (~93 MB; download separately if excluded)
+                                # Download: https://github.com/Eng-AbdelghanyOmar/dental-tooth-segmentation-unet/releases/download/v1.0.0/best_model.pth
 ```
 
 ---
@@ -77,6 +78,7 @@ dental-tooth-segmentation-unet/
    export FLASK_SECRET_KEY="$(python -c 'import secrets; print(secrets.token_hex(24))')"
    ```
 3. Place `best_model.pth` inside `models/` and run:
+   - Download `best_model.pth` (93.4 MB): [GitHub Releases v1.0.0](https://github.com/Eng-AbdelghanyOmar/dental-tooth-segmentation-unet/releases/download/v1.0.0/best_model.pth)
    ```bash
    python app.py
    ```
