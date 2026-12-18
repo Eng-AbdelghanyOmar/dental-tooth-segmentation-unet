@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+*.log
+cloudflared*
+models/*.pth
+models/*.pt
+static/uploads/*
+static/outputs/*
+static/overlays/*
+!static/uploads/.gitkeep
+!static/outputs/.gitkeep
+!static/overlays/.gitkeep
+!models/.gitkeep
